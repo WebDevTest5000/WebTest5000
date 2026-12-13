@@ -4,12 +4,6 @@ import pytest
 import playwright
 from playwright.sync_api import Playwright, expect
 from playwright.sync_api import sync_playwright
-#def function5(c):
-   #x = 5
-    #return c + 4
-
-#def test_simple():
-    #assert function5(5) == 9
 
 
 
